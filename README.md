@@ -59,3 +59,7 @@ The scripts cover core views, the sample workflow, local storage error handling 
 ## Product discovery
 
 [Product discovery in Brazilian Portuguese](PRODUCT.pt-BR.md) outlines hypotheses and questions for user research. It makes no implementation or release commitments.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
