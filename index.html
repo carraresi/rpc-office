@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>RPC Office · Virtual office demo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="local-features.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brandmark">R<span>•</span></span>
+        <div><b>RPC Office</b><small>VIRTUAL OFFICE DEMO</small></div>
+      </div>
+      <div class="workspace">
+        <span class="workspace-icon">R</span>
+        <div><b>RPC Office</b><small>Sample workspace</small></div>
+        <span class="chev">⌄</span>
+      </div>
+      <p class="nav-label">WORKSPACE</p>
+      <nav id="nav" aria-label="Main navigation"></nav>
+      <div class="side-bottom">
+        <div class="privacy">
+          <span>◈</span>
+          <div><b>Local demo</b><small>No external publishing</small></div>
+        </div>
+        <div class="profile"><span>A</span><div><b>Alex</b><small>CEO</small></div></div>
+      </div>
+    </aside>
+    <div class="main-wrap">
+      <header class="topbar">
+        <button id="menu" class="icon-btn mobile-only" aria-label="Open menu">☰</button>
+        <div class="crumb"><span>RPC Office</span><span> / </span><strong id="crumb">Virtual office</strong></div>
+        <div class="top-actions">
+          <span class="demo-pill"><i></i> Demo data</span>
+          <button class="avatar-top" data-agent="alex" aria-label="View Alex’s profile">A</button>
+        </div>
+      </header>
+      <main id="app" tabindex="-1"></main>
+    </div>
+  </div>
+  <div id="backdrop" class="backdrop" hidden></div>
+  <aside id="drawer" class="drawer" aria-label="Agent details" hidden></aside>
+  <script src="demo-data.js"></script>
+  <script src="app.js"></script>
+  <script src="local-features.js"></script>
+</body>
+</html>
