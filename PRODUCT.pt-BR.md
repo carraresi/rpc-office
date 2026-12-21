@@ -1,31 +1,25 @@
-# RPC Office — caminhos para um produto
+# RPC Office em português
 
-> Documento de descoberta, não um plano aprovado. O projeto atual é um protótipo visual com dados fictícios e sem integração real, autenticação ou execução de agentes.
+[Visão geral em inglês](README.md) · [Como abrir a demonstração](README.md#run-locally)
 
-## Hipótese
+Um cliente quer renovar o contrato. Antes de decidir, você precisa saber quanto a renovação vai custar e se alguma cláusula mudou. Dá para descobrir quem está cuidando de cada ponto sem abrir várias conversas?
 
-Um escritório visual pode ajudar uma equipe pequena a entender o que está acontecendo, identificar decisões pendentes e acompanhar o trabalho de pessoas e agentes em um só lugar. Antes de construir mais, é preciso validar se essa visualização resolve um problema frequente melhor do que as ferramentas já usadas.
+## Experimente com um pedido fictício
 
-## Para quem?
+1. Abra **Daily brief** e selecione **View renewal**. Ana registra o pedido, Lia confere os valores e Caio revisa o contrato. Morgan reúne as duas análises.
+2. Em **Virtual office**, escolha uma dessas pessoas. Veja o que ela está fazendo e o que falta entregar.
+3. Compare **Approvals** com **Needs your attention**. A primeira tela mostra exemplos de leitura. Na segunda, você pode criar uma pendência fictícia, marcar como revisada e reabrir.
 
-Começar com um perfil específico: por exemplo, uma equipe pequena que coordena projetos e experimenta agentes de IA. Entrevistar pessoas desse perfil sobre o fluxo atual, o que é difícil de acompanhar e como verificam resultados. Evitar presumir que todos precisam de um escritório isométrico.
+A interface está em inglês. A demonstração não executa agentes, não envia mensagens e não aprova contratos. Notas e pendências manuais ficam no navegador, sem login, criptografia ou sincronização. Use apenas dados fictícios.
 
-## Primeiro experimento
+## O que queremos descobrir
 
-Mostrar o protótipo a algumas pessoas com dados fictícios. Pedir que encontrem uma tarefa bloqueada, expliquem uma aprovação e identifiquem o próximo passo. Observar entendimento, tempo e erros; perguntar se voltariam a usar e por quê. Registrar aprendizados antes de escolher funcionalidades.
+Peça a alguém que coordena uma equipe pequena para encontrar uma tarefa bloqueada, explicar quem precisa agir e indicar o próximo passo. Observe onde a pessoa hesita e quanto tempo leva. Depois, pergunte como ela resolveria a mesma situação hoje.
 
-## Da demonstração ao produto
+Vale testar se a sala virtual ajuda mais do que uma lista de tarefas. Para quem usa teclado ou uma tela pequena, a informação também precisa ser fácil de encontrar fora do mapa.
 
-- Definir o problema e uma única jornada de valor; testar acessibilidade e uso em telas menores.
-- Projetar autenticação, permissões, isolamento entre equipes, auditoria e recuperação de dados antes de lidar com informações reais.
-- Avaliar integrações por contratos documentados, com acesso mínimo e revisão humana para ações consequentes. Paperclip e QVAC são projetos separados; nenhuma integração está pronta aqui.
-- Medir confiabilidade, custo e utilidade com um piloto limitado. Só depois decidir hospedagem, suporte, preços e modelo comercial.
+## Antes de usar dados reais
 
-## Perguntas abertas
+Precisamos avaliar autenticação, permissões, isolamento entre equipes, histórico de alterações e recuperação de dados. Qualquer integração futura precisa de limites de acesso e revisão humana para ações com consequências externas. Não há integração ativa com Paperclip ou QVAC.
 
-- Quem tomará decisões usando a interface e qual decisão é mais difícil hoje?
-- O que precisa ser local ou privado? Como o usuário revisará e reverterá ações?
-- Qual parte deve ser aberta à comunidade e qual serviço, se houver, justificaria cobrança?
-- Qual licença preserva os objetivos do projeto e as obrigações das dependências?
-
-Estas são hipóteses para conversa, não promessas de funcionalidades, segurança ou resultados.
+O [protótipo usa a licença MIT](LICENSE). Hospedagem, suporte e modelo comercial continuam em estudo.
