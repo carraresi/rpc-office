@@ -1,8 +1,22 @@
 # RPC Office
 
-RPC Office is a static prototype of a virtual office. Explore a fictional team of ten people, follow a contract renewal across departments and see which decisions need review. The interface and examples are in English.
+**A client wants to renew a contract. Who needs to weigh in before you can decide?**
 
-**Demo only.** All names, projects, activities and financial figures are examples. The prototype has no authentication, live business data or agent execution. It is unsuitable for production or sensitive information.
+[Run locally](#run-locally) · [Walkthrough](#walk-through-the-demo) · [Browser storage](#browser-storage) · [Português](PRODUCT.pt-BR.md)
+
+Follow one request through a fictional office of ten people. In **Daily brief**, choose **View renewal** to see what each person contributes.
+
+```mermaid
+flowchart LR
+  A["Ana · Client Services"] --> B["Lia · Finance"]
+  A --> C["Caio · Legal"]
+  B --> D["Morgan · Chief of Staff"]
+  C --> D
+```
+
+Lia checks costs and timing. Caio reviews the terms. Morgan combines their findings into a recommendation. The final decision stays with you.
+
+> **Interactive demo.** The interface is in English. All names, projects and amounts are fictional. There is no sign-in, agent execution or live approval. Use sample data only.
 
 ## Run locally
 
