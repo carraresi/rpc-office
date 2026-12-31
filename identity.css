@@ -1,10 +1,10 @@
-/* RPC Office identity: scoped to this demo. */
+/* Your Virtual Office demo */
 :root { --ink:#082F2D; --muted:#49635F; --paper:#FAF5E9; --card:#FFFFFF; --line:#D7DED8; --nav:#082F2D; --shadow:0 8px 24px rgba(8,47,45,.04); }
 html, body { font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; }
 .sidebar { background:#082F2D; color:#C2D4CD; }
 .brand { display:flex; flex-direction:column; align-items:flex-start; gap:8px; padding:2px 8px 24px; }
-.rpc-logo { display:block; width:165px; max-width:100%; height:auto; }
-.brand small { color:#C2D4CD; font-size:9px; letter-spacing:.12em; margin:0; }
+.rpc-logo { display:block; width:184px; max-width:100%; height:auto; }
+.brand small { color:#C2D4CD; font-size:11px; letter-spacing:.02em; margin:0; }
 .workspace { background:#123D39; border-color:#38605C; border-radius:8px; }
 .workspace-icon { background:#082F2D; border-radius:4px; padding:4px; }
 .workspace-icon img { display:block; width:24px; height:24px; object-fit:contain; }

@@ -1,4 +1,4 @@
-# RPC Office
+# Your Virtual Office
 
 **A client wants to renew a contract. Who needs to weigh in before you can decide?**
 
@@ -26,7 +26,7 @@ The app uses plain HTML, CSS and JavaScript. No build, package installation, acc
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Open [RPC Office on your computer](http://127.0.0.1:8765/) in a browser. Press Ctrl+C in the terminal to stop the server. Keep the development server on the loopback address.
+Open [Your Virtual Office](http://127.0.0.1:8765/) in a browser. Press Ctrl+C in the terminal to stop the server. Keep the development server on the loopback address.
 
 ## Walk through the demo
 
@@ -45,7 +45,7 @@ Open [RPC Office on your computer](http://127.0.0.1:8765/) in a browser. Press C
 | Communications | Illustrates a workflow. It reads no events and sends no requests. |
 | Limits | Describes a proposed policy. No runner enforces it. |
 
-RPC Office is independent of Paperclip and QVAC. This demo has no integration with either project and claims no endorsement.
+Your Virtual Office is independent of Paperclip and QVAC. This demo has no integration with either project and claims no endorsement.
 
 ## Browser storage
 
@@ -55,7 +55,7 @@ The app provides no encryption, backup or synchronization. Clearing site data ca
 
 ## Development and tests
 
-- `index.html` loads the two stylesheets, then `demo-data.js`, `app.js` and `local-features.js` in order.
+- `index.html` loads the three stylesheets, then `demo-data.js`, `app.js` and `local-features.js` in order.
 - `demo-data.js` defines the team and reporting relationships. `app.js` renders seven core views. `local-features.js` adds five more and handles browser storage and the calculator.
 - Stored note categories retain the original values `Agente` and `Projeto`. The interface displays **Agent** and **Project** without migrating saved data.
 - `run-policy.mjs` exports the standalone evaluator `avaliarExecucao`. Its original field names, including `permitir` and `motivo`, remain in place. The reason text is in English. The browser does not load this module.
