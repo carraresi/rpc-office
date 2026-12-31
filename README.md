@@ -18,6 +18,8 @@ Lia checks costs and timing. Caio reviews the terms. Morgan combines their findi
 
 > **Interactive demo.** The interface is in English. All names, projects and amounts are fictional. There is no sign-in, agent execution or live approval. Use sample data only.
 
+For a different scenario, [try the morning briefing in your browser](https://rodrigocarraresi.com/en/projects/your-virtual-office/). You have 30 minutes before your first meeting. Morgan ranks three decisions and drafts a reply. You decide what to approve. The simulation sends nothing.
+
 ## Run locally
 
 The app uses plain HTML, CSS and JavaScript. No build, package installation, account or API key is required. With Python 3 installed, run this command from the project directory.

@@ -4,6 +4,8 @@
 
 Um cliente quer renovar o contrato. Antes de decidir, você precisa saber quanto a renovação vai custar e se alguma cláusula mudou. Dá para descobrir quem está cuidando de cada ponto sem abrir várias conversas?
 
+[Veja também a simulação de uma manhã corrida](https://rodrigocarraresi.com/projects/your-virtual-office/). Faltam 30 minutos para a primeira reunião. Morgan põe três decisões em ordem de urgência e prepara uma resposta. Você decide o que aprovar. A simulação não envia mensagens.
+
 ## Experimente com um pedido fictício
 
 1. Abra **Daily brief** e selecione **View renewal**. Ana registra o pedido, Lia confere os valores e Caio revisa o contrato. Morgan reúne as duas análises.
